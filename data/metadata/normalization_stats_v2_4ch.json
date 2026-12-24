@@ -1,0 +1,71 @@
+{
+  "version": "tcir-v2-4ch-normalization-v1",
+  "fit_split": "train",
+  "dataset_index_sha256": "0c069c549399098794bc4d4b5b924da65ea98936ff8312809d8449de70ed85ff",
+  "dataset_index": "tcir_merged_index_v2.csv",
+  "channel_names": [
+    "IR1",
+    "WV",
+    "VIS",
+    "PMW"
+  ],
+  "selected_channels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "mean": [
+    267.26483521845336,
+    235.89027738069112,
+    0.4605881002125979,
+    0.4938342990166979
+  ],
+  "std": [
+    27.155427688239786,
+    11.641255887820199,
+    0.6900164642076391,
+    1.4908710532441567
+  ],
+  "valid_pixels": [
+    30427780,
+    30462157,
+    20207784,
+    30461302
+  ],
+  "missing_pixels": [
+    600188,
+    565811,
+    10820184,
+    566666
+  ],
+  "valid_fraction": [
+    0.9806565483115104,
+    0.9817644842227503,
+    0.6512764226133017,
+    0.98173692843824
+  ],
+  "training_frames": 60059,
+  "training_storms": 1101,
+  "sample_size_used": 768,
+  "sample_storms": 74,
+  "seed": 42,
+  "block_size": 16,
+  "sampling_strategy": "proportional stratification by source and storm_first_year, random contiguous blocks within source-row-ordered strata",
+  "source_sample_counts": {
+    "atln_epac_wpac": 505,
+    "cpac_io_sh": 263
+  },
+  "sample_file": "normalization_stats_v2_4ch_sample.csv",
+  "sample_file_sha256": "5a5fa387cf6716fffb21a3cd7dbc16b1ff97d30307a1faa7ee9604d02a225bdb",
+  "quality_file": "normalization_stats_v2_4ch_quality.csv",
+  "quality_file_sha256": "b31a9742449730c83c2a43d8fecf8c9020de57b21d539dc9bcad1e4f26db8a14",
+  "pmw_sentinel_threshold": 10000000000.0,
+  "std_definition": "population, finite observed pixels only",
+  "timing": {
+    "wall_seconds_this_execution": 505.376379000023,
+    "raw_read_seconds": 503.97097139968537,
+    "compute_seconds": 1.0691250988747925,
+    "cached_frames": 0
+  }
+}

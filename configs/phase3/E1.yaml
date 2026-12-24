@@ -1,0 +1,35 @@
+experiment: E1
+input_mode: ir1_wv_vis_pmw
+model:
+  use_masks: true
+  gated: false
+  local_global: false
+  ordinal: false
+dropout:
+  enabled: false
+  observed_missingness_scale: 0.5
+  partial_probability: 0.0
+  partial_fraction: 0.15
+loss:
+  regression_weight: 1.0
+  ordinal_weight: 0.0
+  consistency_weight: 0.0
+  regression_scale: 10.0
+  consistency_temperature: 8.0
+  intensity_weighted: false
+  class_weighted: false
+training:
+  seed: 42
+  batch_size: 4
+  num_workers: 0
+  epochs: 20
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  amp: true
+  max_grad_norm: 5.0
+  early_stopping_patience: 5
+  lr_patience: 2
+  lr_factor: 0.5
+  shuffle_train: true
+  smoke_train_frames: 8
+  smoke_val_frames: 4

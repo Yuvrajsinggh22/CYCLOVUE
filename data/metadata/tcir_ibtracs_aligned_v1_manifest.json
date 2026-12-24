@@ -1,0 +1,39 @@
+{
+  "version": "tcir-ibtracs-alignment-v1",
+  "tcir_index_sha256": "0c069c549399098794bc4d4b5b924da65ea98936ff8312809d8449de70ed85ff",
+  "ibtracs_csv_sha256": "1e892624f97f5481cddf6b8e9e65be2925fa0a3336f399f5b9fd87fbb463fb78",
+  "ibtracs_source": "ibtracs.NI.list.v04r01.csv",
+  "ibtracs_preprocessing": {
+    "units_row_removed": true,
+    "source_records": 62848,
+    "invalid_key_or_position_records": 0,
+    "non_main_records_excluded": 393,
+    "eligible_records": 62455,
+    "eligible_storms": 1849,
+    "eligible_basin_counts": {
+      "NI": 57587,
+      "WP": 4386,
+      "NA": 482
+    }
+  },
+  "tolerances": {
+    "minimum_exact_anchors": 2,
+    "exact_distance_km": 100.0,
+    "approximate_distance_km": 75.0,
+    "approximate_time_hours": 3.0
+  },
+  "identity_status": {
+    "unmatched": 1292,
+    "verified": 87
+  },
+  "observation_status": {
+    "unmatched": 71368,
+    "matched": 3711
+  },
+  "outputs": {
+    "tcir_ibtracs_aligned_v1.csv": "6931601c4dfc74f7e558dc0eae324f8c06fa5a42313e5a7c86614081b6acdf89",
+    "tcir_ibtracs_aligned_v1_crosswalk.csv": "1d8eae263b555b9189ecf19c044bdc043ef49a35821b6adbb27ed34cfa67a81e",
+    "tcir_ibtracs_aligned_v1_coverage.csv": "50e3f357de22dc1bbcfdcbfc3534645a21deafcf82b65f4b2f426d92ffec4b84"
+  },
+  "input_policy": "Best-track fields are reserved metadata/targets and must not enter contemporaneous image-model inputs."
+}

@@ -1,0 +1,13 @@
+# Shared Phase 3C fine-tuning/runtime defaults. Primary E0/E1/E2 architecture files remain unchanged.
+backbone_learning_rate: 0.0001
+stem_and_head_learning_rate: 0.0003
+weight_decay: 0.0001
+batch_candidates: [16, 32, 64]
+worker_candidates: [0, 2, 4]
+prefetch_factor: 2
+persistent_workers: true
+pin_memory: true
+channels_last: true
+vram_headroom_fraction: 0.15
+# Use a measured common batch size; full training refuses to infer it silently.
+selection_metric: common_mae_kt

@@ -1,0 +1,2 @@
+# Optional standalone experiment tracking. Install in a separate environment/overlay.
+mlflow-skinny==3.19.0

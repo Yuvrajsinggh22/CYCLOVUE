@@ -1,0 +1,737 @@
+{
+  "overall": [
+    {
+      "frames": 4480,
+      "storms": 92,
+      "mae": 7.367814964056015,
+      "mse": 96.47246172109759,
+      "rmse": 9.822039590690805,
+      "r2": 0.8625189209307548,
+      "bias": -0.9900688673768725,
+      "median_ae": 5.600730895996094,
+      "error_std": 9.772012349508604,
+      "p90_ae": 15.913349914550782,
+      "p95_ae": 20.520769119262702,
+      "model_id": "efficientnet_b0",
+      "storm_balanced_mae": 7.151208007458643,
+      "storm_balanced_rmse": 9.440777950317251,
+      "vis_error_spearman": -0.024401952825015484,
+      "frame_mae_ci_low": 6.800175870479183,
+      "frame_mae_ci_high": 7.922941992630112,
+      "frame_rmse_ci_low": 9.057787848883649,
+      "frame_rmse_ci_high": 10.525648710693343,
+      "storm_balanced_mae_ci_low": 6.658090145595388,
+      "storm_balanced_mae_ci_high": 7.69376491805,
+      "storm_balanced_rmse_ci_low": 8.789553358285882,
+      "storm_balanced_rmse_ci_high": 10.153375416772157
+    },
+    {
+      "frames": 4480,
+      "storms": 92,
+      "mae": 7.402079943673951,
+      "mse": 99.4042043640278,
+      "rmse": 9.970165713970244,
+      "r2": 0.8583409499853402,
+      "bias": -0.513124456150191,
+      "median_ae": 5.532505035400391,
+      "error_std": 9.956952729451332,
+      "p90_ae": 16.069020462036132,
+      "p95_ae": 20.70527572631836,
+      "model_id": "mobilenetv2",
+      "storm_balanced_mae": 6.973206606520144,
+      "storm_balanced_rmse": 9.402465562010981,
+      "vis_error_spearman": -0.018986277656397144,
+      "frame_mae_ci_low": 6.797083543491572,
+      "frame_mae_ci_high": 7.975940402327952,
+      "frame_rmse_ci_low": 9.169539701764826,
+      "frame_rmse_ci_high": 10.733026886746883,
+      "storm_balanced_mae_ci_low": 6.486058372512714,
+      "storm_balanced_mae_ci_high": 7.487682245193516,
+      "storm_balanced_rmse_ci_low": 8.716604886592675,
+      "storm_balanced_rmse_ci_high": 10.184579953029102
+    },
+    {
+      "frames": 4480,
+      "storms": 92,
+      "mae": 7.801613346167973,
+      "mse": 111.79713869326383,
+      "rmse": 10.573416604544807,
+      "r2": 0.8406800138588906,
+      "bias": -0.7394729137420654,
+      "median_ae": 5.795014381408691,
+      "error_std": 10.547526653348909,
+      "p90_ae": 17.09115219116211,
+      "p95_ae": 22.000550270080566,
+      "model_id": "resnet50",
+      "storm_balanced_mae": 7.498637333302509,
+      "storm_balanced_rmse": 10.137034647186427,
+      "vis_error_spearman": -0.027315065570800653,
+      "frame_mae_ci_low": 7.160625402772129,
+      "frame_mae_ci_high": 8.43685111060261,
+      "frame_rmse_ci_low": 9.656345946080611,
+      "frame_rmse_ci_high": 11.41869019210912,
+      "storm_balanced_mae_ci_low": 6.91571515830154,
+      "storm_balanced_mae_ci_high": 8.09026144321995,
+      "storm_balanced_rmse_ci_low": 9.319498601558513,
+      "storm_balanced_rmse_ci_high": 10.967551888390592
+    }
+  ],
+  "classification": {
+    "efficientnet_b0": {
+      "macro_precision": 0.5142043411074266,
+      "macro_recall": 0.4957951155022099,
+      "macro_f1": 0.5021055017969905,
+      "weighted_precision": 0.5216866242817082,
+      "weighted_recall": 0.5229910714285714,
+      "weighted_f1": 0.5195659952072192,
+      "accuracy": 0.5229910714285714,
+      "balanced_accuracy": 0.4957951155022099,
+      "mean_category_distance": 0.5444196428571428,
+      "underclassification_rate": 0.2857142857142857,
+      "overclassification_rate": 0.19129464285714284,
+      "severe_underclassification_rate": 0.04263392857142857,
+      "severe_overclassification_rate": 0.022098214285714287,
+      "confusion_raw": [
+        [
+          0,
+          67,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          561,
+          174,
+          57,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          264,
+          283,
+          185,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          96,
+          298,
+          554,
+          180,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          36,
+          202,
+          307,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          39,
+          197,
+          370,
+          43,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          12,
+          103,
+          188,
+          13
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          24,
+          80
+        ]
+      ],
+      "confusion_normalized": [
+        [
+          0.0,
+          0.8701298701298701,
+          0.11688311688311688,
+          0.012987012987012988,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0012547051442910915,
+          0.7038895859473023,
+          0.21831869510664995,
+          0.07151819322459223,
+          0.005018820577164366,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.35294117647058826,
+          0.3783422459893048,
+          0.24732620320855614,
+          0.0213903743315508,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.08421052631578947,
+          0.2614035087719298,
+          0.48596491228070177,
+          0.15789473684210525,
+          0.010526315789473684,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.004658385093167702,
+          0.055900621118012424,
+          0.3136645962732919,
+          0.4767080745341615,
+          0.14906832298136646,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0030721966205837174,
+          0.059907834101382486,
+          0.30261136712749614,
+          0.5683563748079877,
+          0.06605222734254992,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.006289308176100629,
+          0.03773584905660377,
+          0.3238993710691824,
+          0.5911949685534591,
+          0.040880503144654086
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.009523809523809525,
+          0.22857142857142856,
+          0.7619047619047619
+        ]
+      ],
+      "categories": [
+        "Below Depression (Low Pressure Area / Well-Marked LPA)",
+        "Depression (D)",
+        "Deep Depression (DD)",
+        "Cyclonic Storm (CS)",
+        "Severe Cyclonic Storm (SCS)",
+        "Very Severe Cyclonic Storm (VSCS)",
+        "Extremely Severe Cyclonic Storm (ESCS)",
+        "Super Cyclonic Storm (SuCS)"
+      ]
+    },
+    "mobilenetv2": {
+      "macro_precision": 0.5058900149474194,
+      "macro_recall": 0.48883243967307743,
+      "macro_f1": 0.4945501105101115,
+      "weighted_precision": 0.5315545963763764,
+      "weighted_recall": 0.5245535714285714,
+      "weighted_f1": 0.5247033820372776,
+      "accuracy": 0.5245535714285714,
+      "balanced_accuracy": 0.48883243967307743,
+      "mean_category_distance": 0.5388392857142857,
+      "underclassification_rate": 0.2654017857142857,
+      "overclassification_rate": 0.21004464285714286,
+      "severe_underclassification_rate": 0.03482142857142857,
+      "severe_overclassification_rate": 0.02544642857142857,
+      "confusion_raw": [
+        [
+          0,
+          61,
+          10,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          452,
+          276,
+          65,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          168,
+          346,
+          216,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          56,
+          308,
+          651,
+          115,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          32,
+          231,
+          312,
+          68,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          50,
+          210,
+          322,
+          66,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          13,
+          89,
+          190,
+          25
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          27,
+          77
+        ]
+      ],
+      "confusion_normalized": [
+        [
+          0.0,
+          0.7922077922077922,
+          0.12987012987012986,
+          0.07792207792207792,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.5671267252195734,
+          0.3462986198243413,
+          0.08155583437892096,
+          0.005018820577164366,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.22459893048128343,
+          0.4625668449197861,
+          0.2887700534759358,
+          0.02406417112299465,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.04912280701754386,
+          0.27017543859649124,
+          0.5710526315789474,
+          0.10087719298245613,
+          0.008771929824561403,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.049689440993788817,
+          0.358695652173913,
+          0.484472049689441,
+          0.10559006211180125,
+          0.0015527950310559005,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.004608294930875576,
+          0.07680491551459294,
+          0.3225806451612903,
+          0.4946236559139785,
+          0.10138248847926268,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0031446540880503146,
+          0.040880503144654086,
+          0.279874213836478,
+          0.5974842767295597,
+          0.07861635220125786
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.009523809523809525,
+          0.2571428571428571,
+          0.7333333333333333
+        ]
+      ],
+      "categories": [
+        "Below Depression (Low Pressure Area / Well-Marked LPA)",
+        "Depression (D)",
+        "Deep Depression (DD)",
+        "Cyclonic Storm (CS)",
+        "Severe Cyclonic Storm (SCS)",
+        "Very Severe Cyclonic Storm (VSCS)",
+        "Extremely Severe Cyclonic Storm (ESCS)",
+        "Super Cyclonic Storm (SuCS)"
+      ]
+    },
+    "resnet50": {
+      "macro_precision": 0.5156900899606066,
+      "macro_recall": 0.4781495833469389,
+      "macro_f1": 0.4924218333633958,
+      "weighted_precision": 0.5142896440829057,
+      "weighted_recall": 0.5109375,
+      "weighted_f1": 0.5100698329087773,
+      "accuracy": 0.5109375,
+      "balanced_accuracy": 0.4781495833469389,
+      "mean_category_distance": 0.5736607142857143,
+      "underclassification_rate": 0.2754464285714286,
+      "overclassification_rate": 0.21361607142857142,
+      "severe_underclassification_rate": 0.04285714285714286,
+      "severe_overclassification_rate": 0.03571428571428571,
+      "confusion_raw": [
+        [
+          0,
+          56,
+          15,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          507,
+          189,
+          93,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          205,
+          312,
+          206,
+          24,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          74,
+          276,
+          584,
+          194,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          30,
+          207,
+          304,
+          97,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          56,
+          228,
+          312,
+          51,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          20,
+          93,
+          198,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          33,
+          72
+        ]
+      ],
+      "confusion_normalized": [
+        [
+          0.0,
+          0.7272727272727273,
+          0.19480519480519481,
+          0.07792207792207792,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.6361355081555834,
+          0.2371392722710163,
+          0.11668757841907151,
+          0.010037641154328732,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.27406417112299464,
+          0.41711229946524064,
+          0.27540106951871657,
+          0.03208556149732621,
+          0.001336898395721925,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.06491228070175438,
+          0.24210526315789474,
+          0.512280701754386,
+          0.17017543859649123,
+          0.010526315789473684,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.007763975155279503,
+          0.046583850931677016,
+          0.32142857142857145,
+          0.4720496894409938,
+          0.15062111801242237,
+          0.0015527950310559005,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.006144393241167435,
+          0.08602150537634409,
+          0.35023041474654376,
+          0.4792626728110599,
+          0.07834101382488479,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.009433962264150943,
+          0.06289308176100629,
+          0.29245283018867924,
+          0.6226415094339622,
+          0.012578616352201259
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3142857142857143,
+          0.6857142857142857
+        ]
+      ],
+      "categories": [
+        "Below Depression (Low Pressure Area / Well-Marked LPA)",
+        "Depression (D)",
+        "Deep Depression (DD)",
+        "Cyclonic Storm (CS)",
+        "Severe Cyclonic Storm (SCS)",
+        "Very Severe Cyclonic Storm (VSCS)",
+        "Extremely Severe Cyclonic Storm (ESCS)",
+        "Super Cyclonic Storm (SuCS)"
+      ]
+    }
+  },
+  "historical": [
+    {
+      "model_id": "efficientnet_b0",
+      "historical_mae": 7.3678,
+      "historical_rmse": 9.822,
+      "recomputed_mae": 7.367814964056015,
+      "recomputed_rmse": 9.822039590690805,
+      "mae_delta": 1.496405601475459e-05,
+      "rmse_delta": 3.9590690805724194e-05,
+      "tolerance_kt": 0.01,
+      "within_tolerance": true
+    },
+    {
+      "model_id": "mobilenetv2",
+      "historical_mae": 7.4021,
+      "historical_rmse": 9.9702,
+      "recomputed_mae": 7.402079943673951,
+      "recomputed_rmse": 9.970165713970244,
+      "mae_delta": -2.0056326048845108e-05,
+      "rmse_delta": -3.4286029755747904e-05,
+      "tolerance_kt": 0.01,
+      "within_tolerance": true
+    },
+    {
+      "model_id": "resnet50",
+      "historical_mae": 7.8016,
+      "historical_rmse": 10.5734,
+      "recomputed_mae": 7.801613346167973,
+      "recomputed_rmse": 10.573416604544807,
+      "mae_delta": 1.3346167973438128e-05,
+      "rmse_delta": 1.660454480756357e-05,
+      "tolerance_kt": 0.01,
+      "within_tolerance": true
+    }
+  ],
+  "paired": [
+    {
+      "model_a": "efficientnet_b0",
+      "model_b": "mobilenetv2",
+      "storms": 92,
+      "frames": 4480,
+      "seed": 42,
+      "repeats": 2000,
+      "mae_difference": -0.03426497961793627,
+      "mae_ci_low": -0.26800018804745673,
+      "mae_ci_high": 0.19704575749958164,
+      "rmse_difference": -0.14812612327943953,
+      "rmse_ci_low": -0.44237362135933045,
+      "rmse_ci_high": 0.14823593751164799
+    },
+    {
+      "model_a": "efficientnet_b0",
+      "model_b": "resnet50",
+      "storms": 92,
+      "frames": 4480,
+      "seed": 42,
+      "repeats": 2000,
+      "mae_difference": -0.4337983821119581,
+      "mae_ci_low": -0.7022420121449645,
+      "mae_ci_high": -0.1773778439560152,
+      "rmse_difference": -0.7513770138540021,
+      "rmse_ci_low": -1.1223732482762876,
+      "rmse_ci_high": -0.3682393857658
+    },
+    {
+      "model_a": "mobilenetv2",
+      "model_b": "resnet50",
+      "storms": 92,
+      "frames": 4480,
+      "seed": 42,
+      "repeats": 2000,
+      "mae_difference": -0.3995334024940218,
+      "mae_ci_low": -0.6623644282125108,
+      "mae_ci_high": -0.1460360375740812,
+      "rmse_difference": -0.6032508905745626,
+      "rmse_ci_low": -0.9373188900732141,
+      "rmse_ci_high": -0.266504752403757
+    }
+  ],
+  "bootstrap": {
+    "seed": 42,
+    "repeats": 2000,
+    "unit": "storm_id",
+    "interval": "95% percentile; paired differences A minus B"
+  },
+  "preprocessing_equal_frames": 4480,
+  "legacy_vis_sentinel_pixels": 0,
+  "regional_proxy": "IO, latitude >=0, longitude normalized 40\u2013100E; descriptive geographic proxy, no verified IMD agency label",
+  "notes": "Macro classification averages all eight categories (zero for unsupported); balanced accuracy averages supported recalls; zero variance R2 undefined."
+}

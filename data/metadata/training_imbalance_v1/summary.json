@@ -1,0 +1,177 @@
+{
+  "version": "training-imbalance-v1",
+  "fit_split": "train",
+  "index_sha256": "0c069c549399098794bc4d4b5b924da65ea98936ff8312809d8449de70ed85ff",
+  "normalization_sha256": "c84958793577a9531c618b9aa32dfd86566eddad8625d318ba1111af400bd466",
+  "training_frames": 60059,
+  "training_storms": 1101,
+  "vmax_kt": {
+    "count": 60059.0,
+    "mean": 48.323315406516926,
+    "std": 28.161435808082015,
+    "min": 10.0,
+    "10%": 23.0,
+    "25%": 28.0,
+    "50%": 40.0,
+    "75%": 60.0,
+    "90%": 90.0,
+    "95%": 110.0,
+    "max": 170.0
+  },
+  "storm_frames": {
+    "count": 1101.0,
+    "mean": 54.549500454132605,
+    "std": 29.133057640376503,
+    "min": 3.0,
+    "25%": 33.0,
+    "50%": 51.0,
+    "75%": 71.0,
+    "max": 191.0
+  },
+  "weak_frames_lt34": 23849,
+  "extreme_frames_ge90": 7057,
+  "super_frames_ge120": 1934,
+  "weak_storms": 1089,
+  "extreme_storms": 344,
+  "super_storms": 165,
+  "candidate_category_weights": [
+    {
+      "category": "Below Depression (Low Pressure Area / Well-Marked LPA)",
+      "frames": 1215,
+      "storms": 271,
+      "candidate_class_weight": 6.178909465020576
+    },
+    {
+      "category": "Depression (D)",
+      "frames": 12765,
+      "storms": 1016,
+      "candidate_class_weight": 0.5881218174696435
+    },
+    {
+      "category": "Deep Depression (DD)",
+      "frames": 9869,
+      "storms": 1070,
+      "candidate_class_weight": 0.7607027054412808
+    },
+    {
+      "category": "Cyclonic Storm (CS)",
+      "frames": 13490,
+      "storms": 999,
+      "candidate_class_weight": 0.5565140845070423
+    },
+    {
+      "category": "Severe Cyclonic Storm (SCS)",
+      "frames": 8755,
+      "storms": 728,
+      "candidate_class_weight": 0.8574957167332953
+    },
+    {
+      "category": "Very Severe Cyclonic Storm (VSCS)",
+      "frames": 6908,
+      "storms": 532,
+      "candidate_class_weight": 1.0867653445280834
+    },
+    {
+      "category": "Extremely Severe Cyclonic Storm (ESCS)",
+      "frames": 5123,
+      "storms": 344,
+      "candidate_class_weight": 1.4654255319148937
+    },
+    {
+      "category": "Super Cyclonic Storm (SuCS)",
+      "frames": 1934,
+      "storms": 165,
+      "candidate_class_weight": 3.88178645294726
+    }
+  ],
+  "candidate_regression_weights": [
+    {
+      "intensity_bin_kt": "<34",
+      "frames": 23849,
+      "storms": 1089,
+      "candidate_regression_weight": 0.7743314380590854
+    },
+    {
+      "intensity_bin_kt": "34\u2013<64",
+      "frames": 22245,
+      "storms": 999,
+      "candidate_regression_weight": 0.8017625632350825
+    },
+    {
+      "intensity_bin_kt": "64\u2013<90",
+      "frames": 6908,
+      "storms": 532,
+      "candidate_regression_weight": 1.438751582866758
+    },
+    {
+      "intensity_bin_kt": "90\u2013<120",
+      "frames": 5123,
+      "storms": 344,
+      "candidate_regression_weight": 1.6707051100166346
+    },
+    {
+      "intensity_bin_kt": ">=120",
+      "frames": 1934,
+      "storms": 165,
+      "candidate_regression_weight": 2.719153620220102
+    }
+  ],
+  "weight_definition": "inverse frequency for provisional categories, inverse square root frequency for fixed intensity bins; each normalized to sample-weighted mean one; candidates only, not applied",
+  "quality_sample_frames": 768,
+  "quality_sample_storms": 74,
+  "quality_scope": "sampled train observations from normalization, not a full-image missingness census",
+  "channel_missingness": [
+    {
+      "group_type": "all",
+      "group": "all",
+      "channel": "IR1",
+      "sampled_frames": 768,
+      "sampled_storms": 74,
+      "valid_pixels": 30427780,
+      "missing_pixels": 600188,
+      "valid_fraction": 0.9806565483115104,
+      "fully_available_frames": 678,
+      "partially_missing_frames": 76,
+      "fully_missing_frames": 14
+    },
+    {
+      "group_type": "all",
+      "group": "all",
+      "channel": "WV",
+      "sampled_frames": 768,
+      "sampled_storms": 74,
+      "valid_pixels": 30462157,
+      "missing_pixels": 565811,
+      "valid_fraction": 0.9817644842227503,
+      "fully_available_frames": 753,
+      "partially_missing_frames": 1,
+      "fully_missing_frames": 14
+    },
+    {
+      "group_type": "all",
+      "group": "all",
+      "channel": "VIS",
+      "sampled_frames": 768,
+      "sampled_storms": 74,
+      "valid_pixels": 20207784,
+      "missing_pixels": 10820184,
+      "valid_fraction": 0.6512764226133017,
+      "fully_available_frames": 410,
+      "partially_missing_frames": 156,
+      "fully_missing_frames": 202
+    },
+    {
+      "group_type": "all",
+      "group": "all",
+      "channel": "PMW",
+      "sampled_frames": 768,
+      "sampled_storms": 74,
+      "valid_pixels": 30461302,
+      "missing_pixels": 566666,
+      "valid_fraction": 0.98173692843824,
+      "fully_available_frames": 748,
+      "partially_missing_frames": 6,
+      "fully_missing_frames": 14
+    }
+  ]
+}

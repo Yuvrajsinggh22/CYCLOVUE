@@ -1,0 +1,119 @@
+# ---- Datasets (never push these) ----
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/metadata/*
+!data/metadata/.gitkeep
+
+# Common dataset file types, in case someone stores them outside data/
+*.h5
+*.hdf5
+*.tar.gz
+*.tar
+*.zip
+*.nc
+*.grib
+*.grib2
+
+# ---- Trained models / checkpoints ----
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.h5weights
+*.onnx
+*.pkl
+*.joblib
+
+# ---- Local config (contains machine-specific absolute paths) ----
+config.local.yaml
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Jupyter ----
+*.ipynb_checkpoints
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
+
+# Phase 1 recovery and local test dependencies
+.phase1-deps/
+.tmp.driveupload/
+CYCLOVUE/Data/Raw/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Phase 2 generated results and local experiment tracking
+reports/phase2/*
+!reports/phase2/historical_2017_v1/
+reports/phase2/historical_2017_v1/*
+!reports/phase2/historical_2017_v1/evaluation_metrics.json
+!reports/phase2/historical_2017_v1/historical_comparison.csv
+!reports/phase2/historical_2017_v1/overall_metrics.csv
+!reports/phase2/historical_2017_v1/category_metrics.csv
+!reports/phase2/historical_2017_v1/subgroup_metrics.csv
+!reports/phase2/historical_2017_v1/paired_comparisons.csv
+!reports/phase2/historical_2017_v1/efficiency_benchmarks.csv
+.phase2-deps/
+mlruns/
+.tmp.drivedownload/
+
+# Phase 3B generated smoke runs and checkpoints
+reports/phase3b/
+
+# Phase 3C pilot and generated training metrics
+reports/phase3c/
+
+# Local deployment bundles and development caches
+/phase3c_optimized_v1/
+.cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+*.zip
+*.7z
+*.rar
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.sqlite
+*.sqlite3
+*.p12
+*.pfx
+*.secret
+*.token
+*service_account*.json
+*credentials*.json
+
+# Shareable aggregate metadata
+!data/metadata/normalization_stats_v2_4ch.json
+!data/metadata/tcir_ibtracs_aligned_v1_manifest.json
+!data/metadata/training_imbalance_v1/
+data/metadata/training_imbalance_v1/*
+!data/metadata/training_imbalance_v1/summary.json

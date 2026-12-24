@@ -1,0 +1,61 @@
+# CYCLOVUE — local paths configuration
+# Edit ONLY the paths below. config.local.yaml (gitignored) can override
+# these if you don't want machine-specific paths committed.
+
+paths:
+  # "drive" = read HDF5 directly from Drive mount (no local copy needed)
+  # "local" = read from local copies on Colab ephemeral disk (faster I/O)
+  data_mode: drive
+
+  # ---- Google Drive (permanent storage — slow random access) ----
+  drive_root: auto
+  tcir_files:
+    all_2017: TCIR-ALL_2017.h5              # overlaps with the two below — deduped at merge time
+    atln_epac_wpac: TCIR-ATLN_EPAC_WPAC.h5
+    cpac_io_sh: TCIR-CPAC_IO_SH.h5
+  ibtracs_csv: ibtracs.NI.list.v04r01.csv
+
+  # ---- Colab local disk (fast, ephemeral — copied here each session) ----
+  local_root: data/raw
+  local_root_free_disk_gb_needed: 50   # rough — copy 45GB of h5 files, leave headroom
+
+  # ---- Outputs ----
+  metadata_dir: data/metadata          # merged index, normalization stats, split assignments
+  index_file: data/metadata/tcir_merged_index.csv  # historical model cohort
+  processed_dir: data/processed
+  models_dir: models
+
+inspection:
+  preview_rows: 5
+  tcir_nan_check_sample_size: 50
+
+# TCIR channel layout is FIXED by the dataset spec (not discovered per-file):
+#   0 = IR1, 1 = WV, 2 = VIS, 3 = PMW
+channels:
+  selected: [0, 1, 2]     # historical model defaults
+  # input_mode: ir1_wv_vis_pmw  # optional: ir1_wv_vis, ir1_wv_pmw, ir1_wv_vis_pmw
+  # For Phase 3 modes point index_file at tcir_merged_index_v2.csv and stats_file
+  # at normalization_stats_v2_4ch.json in a machine-specific config.local.yaml.
+  names: ["IR1", "WV", "VIS", "PMW"]
+  pmw_sentinel_threshold: 1.0e+10   # PMW fill sentinel -> NaN
+
+# Historical year boundaries; v2 applies them to each storm’s earliest observed timestamp.
+split:
+  train_years: [2003, 2014]   # inclusive range
+  val_years: [2015, 2016]
+  test_years: [2017, 2017]
+
+normalization:
+  # Computed once from a SAMPLE of the train split (not the full ~40k frames) —
+  # good enough for mean/std estimation, avoids scanning everything before training.
+  sample_size: 2000
+  stats_file: data/metadata/normalization_stats.json
+
+training:
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-5
+  epochs: 20
+  patience: 5
+  batch_size: 32
+  model_save_path: models/classifier_best.pth
+  eval_save_dir: models/evaluation
