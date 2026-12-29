@@ -67,3 +67,7 @@
 | Original training budget | Twenty validation-driven epochs and patience five, scheduler and clipping. E2 first, E0 second, E1 optional. Additional epochs require explicit authorization and recent validation improvement. |
 | Bounded new checkpoint retention | Preserve best validation common-cohort weights, latest resumable checkpoint, one backup and all epoch metrics in a dedicated new run directory. |
 | Runtime evidence and limitation | The local CUDA pilot is a representative subset timing exercise. Colab connection failed and the approved versioned notebook and source bundle are staged on Drive for direct Colab measurements and full training. |
+
+## Phase 3C checkpoint recovery and selection
+
+Select E2 epoch 11 for overall validation MAE, retain E0 epoch 6 as the high-intensity comparator and E1 epoch 8 for the four-channel comparison. The E2 advantage over E0 is 0.05735 kt on 10,521 shared validation frames. Keep the original downloads and their local SHA-256 inventory. Each backup represents epoch 1. E0 session records corroborate resumption after epoch 4. E2 skipped two nonfinite-gradient updates after selection. Wind averaging periods require harmonization before interpreting severity categories as operational labels. The test cohort remains reserved. [Closure evidence](PHASE_3C_TRAINING_COMPLETION_REPORT.md)

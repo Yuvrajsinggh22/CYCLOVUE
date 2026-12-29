@@ -84,7 +84,16 @@ mlruns/
 reports/phase3b/
 
 # Phase 3C pilot and generated training metrics
-reports/phase3c/
+reports/phase3c/*
+!reports/phase3c/closure/
+reports/phase3c/closure/*
+!reports/phase3c/closure/training_summary.json
+!reports/phase3c/closure/validation_mae.png
+!reports/phase3c/closure/comparison.png
+!reports/phase3c/closure/loss.png
+!reports/phase3c/closure/learning_rates.png
+!reports/phase3c/closure/ordinal.png
+!reports/phase3c/closure/duration.png
 
 # Local deployment bundles and development caches
 /phase3c_optimized_v1/

@@ -236,4 +236,8 @@ The current launcher is [12_phase3c_optimized_training_colab.ipynb](notebooks/12
 
 Open the notebook on a GPU runtime and run its cells in order. It verifies the bundle, capacity-checks one local cache, and benchmarks batch sizes 16/32/64 and DataLoader workers. Full training is disabled by default. When explicitly enabled, E2 runs followed by E0. Set `RUN_OPTIONAL_E1=True` before the pilot to include the preserved E1 configuration in benchmarking and optional full training at the common stable batch. It retains 20 epochs, patience 5, full 60,059/10,540 train/validation rows, original resolution, validity masks and E2 architecture. Reopening and rerunning the notebook after a disconnect resumes from a saved epoch if the current pilot supports the original effective batch. Results and resumable checkpoints are stored under the versioned Drive `runs/` directory.
 
-See [Phase 3C optimization report](PHASE_3C_OPTIMIZATION_REPORT.md) for measured pilot results, verification, and the current execution limitation. Local GPU timings are hardware-specific. A live Colab pilot and full training remain pending because the browser connection could not initialize.
+The [optimization report](PHASE_3C_OPTIMIZATION_REPORT.md) records the earlier local pilot.
+
+## Phase 3C training results
+
+All three Phase 3C runs finished with early stopping. E2 achieved the lowest common validation MAE (8.0084 kt at epoch 11). E0 led on frames at or above 90 kt (11.6598 kt MAE). The three latest checkpoints match the final logs. All three local backups contain epoch 1. Wind averaging conventions remain unresolved and category labels are provisional. The 4,480-frame test split remains reserved. [Training completion report](PHASE_3C_TRAINING_COMPLETION_REPORT.md) · [Epoch metrics](reports/phase3c/closure/training_summary.json)

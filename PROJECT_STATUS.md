@@ -1,7 +1,7 @@
 # CYCLOVUE project status
 
-**Date:** 2026-12-23 (local time)  
-**Current phase:** Phase 3C — Quality-preserving training optimization (implemented and locally verified; Colab execution pending)
+**Milestone** — Phase 3C training closure
+**Current phase** — Phase 3C closed after recovery and validation checks. Phase 3D awaits separate authorization.
 
 | Area | Status | Evidence |
 |---|---|---|
@@ -16,7 +16,7 @@
 | Training and checkpoint infrastructure | Passed | CLI default smoke, validated train/val-only full config, AMP, AdamW, scheduling, early stopping, checkpoint restoration. Actual scaler/scheduler/optimizer restored. |
 | Tests | Passed | 61 passed, 0 failed or skipped. |
 | Local MLflow | Passed | Optional tracking verified with actual E2 smoke records. |
-| Colab runtime and full training | Not verified | Smoke-default guarded notebook syntax and schema validated; full training pending explicit Phase 3C authorization. |
+| Full Colab experiments | Recovered | 40 epochs across E0, E1 and E2. All three best checkpoints passed strict loading and real validation inference. |
 | Wind convention and global coverage | Partial | Agency measurements retained offline; labels remain provisional. |
 | Git history | Open | Original oversized raw blobs retained; cleanup requires explicit approval. |
 
@@ -28,7 +28,7 @@
 | MobileNetV2 | 7.402080 | 9.970166 |
 | ResNet50 | 7.801613 | 10.573417 |
 
-These are Phase 2 historical results and weights, never used as Phase 3 model initialization. E0/E1/E2 smoke results verify execution and do not demonstrate improved performance. Full training and model selection remain Phase 3C work, using v2 train/validation and untouched historical holdout.
+These are Phase 2 historical results and weights, never used as Phase 3 model initialization. E0/E1/E2 smoke results verify execution and do not demonstrate improved performance. Phase 3C checkpoint selection used the corrected training and validation splits.
 
 ## Current deliverables
 
@@ -38,4 +38,4 @@ These are Phase 2 historical results and weights, never used as Phase 3 model in
 - [Phase 3A completion report](PHASE_3A_COMPLETION_REPORT.md), [alignment report](TCIR_IBTRACS_ALIGNMENT_REPORT.md), [Phase 2 completion report](PHASE_2_COMPLETION_REPORT.md), [historical benchmark](MODEL_BENCHMARK_REPORT.md), [failure analysis](MODEL_FAILURE_ANALYSIS.md), [Phase 1 report](PHASE_1_COMPLETION_REPORT.md).
 - [README](README.md) and [decision log](DECISION_LOG.md).
 
-**Phase 3C is authorized and optimized.** The new Colab notebook and source bundle are staged in `My Drive/CYCLOVUE/phase3c_optimized_v1`. The local CUDA pilot and regression checks verify execution. Colab browser initialization failed, so full E2/E0 training and Colab runtime measurements remain pending. See [Phase 3C optimization report](PHASE_3C_OPTIMIZATION_REPORT.md) and [optimized Colab notebook](notebooks/12_phase3c_optimized_training_colab.ipynb).
+All three Phase 3C runs finished with early stopping. E2 achieved the lowest common validation MAE (8.0084 kt at epoch 11). E0 led on frames at or above 90 kt (11.6598 kt MAE). The three latest checkpoints match the final logs. All three local backups contain epoch 1. Wind averaging conventions remain unresolved and category labels are provisional. The 4,480-frame test split remains reserved. [Training completion report](PHASE_3C_TRAINING_COMPLETION_REPORT.md) · [Epoch metrics](reports/phase3c/closure/training_summary.json)
